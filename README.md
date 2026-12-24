@@ -27,7 +27,7 @@ Every TV gets **7 free days** from its first playlist. After that the app needs 
 
 ## Legal use only
 
-DRSAT PRO only plays sources that the user adds. You are responsible for what you add and for having the right to play it. The built-in demo videos are public test streams from their own publishers (Apple, Akamai, Mux, Unified Streaming, Blender open movies).
+DRSAT PRO only plays sources that the user adds. You are responsible for what you add and for having the right to play it. Our server never supplies playlists: there are no ready-made, public or reseller lists in this app. The demo channels are written inside the app and play straight from their own publishers (Apple, Akamai, Mux, Unified Streaming; Blender open movies).
 
 Terms of use: <https://pro.drnablus.com/terms/> · Privacy: <https://pro.drnablus.com/privacy/>
 
