@@ -12,7 +12,7 @@
 - Live TV with channel list over the picture, programme guide (now / next), favourites and channel numbers
 - Movies and series with continue watching, next episode, subtitles and audio track choice
 - Picture size: original, zoom, 4:3, fit to screen
-- Add an Xtream account on the TV, or manage playlists from your phone at **[pro.drnablus.com](https://pro.drnablus.com)** (scan the code on the TV)
+- Add an Xtream account on the TV, or manage playlists from your phone at **[drsatpro.com](https://drsatpro.com)** (scan the code on the TV)
 - PIN for each playlist on the website, parental control in the app
 - English and Arabic
 
@@ -29,7 +29,7 @@ Every TV gets **7 free days** from its first playlist. After that the app needs 
 
 DRSAT PRO only plays sources that the user adds. You are responsible for what you add and for having the right to play it. Our server never supplies playlists: there are no ready-made, public or reseller lists in this app. The demo channels are written inside the app and play straight from their own publishers (Apple, Akamai, Mux, Unified Streaming; Blender open movies).
 
-Terms of use: <https://pro.drnablus.com/terms/> · Privacy: <https://pro.drnablus.com/privacy/>
+Terms of use: <https://drsatpro.com/terms/> · Privacy: <https://drsatpro.com/privacy/>
 
 ## Privacy
 
